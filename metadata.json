@@ -1,0 +1,7 @@
+{
+  "name": "MevzuatAsistanı: Ürün Güvenliği Uzmanı",
+  "description": "7223 sayılı kanun ve AB teknik mevzuatları (LVD, EMC, RED) çerçevesinde üretici ve ithalatçılar için ürün güvenliği analiz asistanı.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
